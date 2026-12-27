@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0e17" />
+  <meta name="description" content="Official privacy policies for mobile apps and games by flubbo." />
+  <title>Privacy Policies — flubbo</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0e17;
+      --card: #141926;
+      --card-inner: #1b2131;
+      --card-inner-hover: #21283c;
+      --border: #232a3b;
+      --border-inner: #2b3348;
+      --border-hover: #38bdf8;
+      --text: #b8c2d4;
+      --strong: #f1f5f9;
+      --heading: #ffffff;
+      --muted: #94a3b8;
+      --link: #22d3ee;
+      --link-hover: #67e8f9;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      padding: 28px 16px 40px;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 14.5px;
+      line-height: 1.6;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 640px;
+      background-color: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .card::before {
+      content: "";
+      display: block;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, #38bdf8 0%, #818cf8 48%, #ec4899 100%);
+    }
+
+    .content {
+      padding: 28px 28px 24px;
+    }
+
+    header {
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--heading);
+    }
+
+    .meta {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    .meta strong {
+      color: var(--strong);
+      font-weight: 600;
+    }
+
+    .policy-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin: 0 0 22px;
+    }
+
+    .policy-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 18px;
+      background-color: var(--card-inner);
+      border: 1px solid var(--border-inner);
+      border-radius: 10px;
+      color: var(--heading);
+      text-decoration: none;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .policy-link:hover {
+      background-color: var(--card-inner-hover);
+      border-color: var(--border-hover);
+      transform: translateY(-1px);
+    }
+
+    .policy-link:active {
+      transform: translateY(0);
+    }
+
+    .policy-link:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 2px;
+    }
+
+    .policy-info {
+      min-width: 0;
+    }
+
+    .policy-title {
+      display: block;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--heading);
+      line-height: 1.3;
+    }
+
+    .policy-desc {
+      display: block;
+      margin-top: 3px;
+      font-size: 13px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+
+    .policy-arrow {
+      flex-shrink: 0;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background-color: rgba(34, 211, 238, 0.1);
+      border: 1px solid rgba(34, 211, 238, 0.25);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--link);
+      transition: background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+    }
+
+    .policy-link:hover .policy-arrow {
+      background-color: rgba(34, 211, 238, 0.18);
+      color: var(--link-hover);
+      transform: translateX(2px);
+    }
+
+    .contact {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--text);
+    }
+
+    .contact a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      transition: color 0.15s ease;
+    }
+
+    .contact a:hover {
+      color: var(--link-hover);
+    }
+
+    footer {
+      margin-top: 26px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    footer p {
+      margin: 0;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 16px 10px 28px;
+      }
+
+      .content {
+        padding: 22px 18px 20px;
+      }
+
+      h1 {
+        font-size: 26px;
+      }
+
+      .policy-link {
+        padding: 14px 15px;
+      }
+    }
+
+    @media print {
+      :root {
+        color-scheme: light;
+      }
+
+      body {
+        background: #ffffff;
+        color: #111111;
+        padding: 0;
+        display: block;
+      }
+
+      .card,
+      .policy-link {
+        background: #ffffff;
+        border-color: #cccccc;
+      }
+
+      .card::before,
+      .policy-arrow {
+        display: none;
+      }
+
+      h1, .policy-title, .policy-desc, .meta, .meta strong, .contact, .contact a, footer p {
+        color: #111111;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="content">
+      <header>
+        <h1>Privacy Policies</h1>
+        <p class="meta">
+          Developer: <strong>flubbo</strong> &bull;
+          Select an application below to view its Privacy Policy.
+        </p>
+      </header>
+
+      <nav class="policy-list" aria-label="Application privacy policies">
+        <!-- Change href if your Summa policy file has a different name -->
+        <a class="policy-link" href="summa.html">
+          <span class="policy-info">
+            <span class="policy-title">Summa</span>
+            <span class="policy-desc">Mobile puzzle game &middot; Privacy Policy</span>
+          </span>
+          <span class="policy-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18l6-6-6-6" />
+            </svg>
+          </span>
+        </a>
+
+        <!-- Change href if your converter policy file has a different name -->
+        <a class="policy-link" href="privacy-policy.html">
+          <span class="policy-info">
+            <span class="policy-title">Zip Html File Converter</span>
+            <span class="policy-desc">Local ZIP &harr; HTML utility app &middot; Privacy Policy</span>
+          </span>
+          <span class="policy-arrow" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18l6-6-6-6" />
+            </svg>
+          </span>
+        </a>
+      </nav>
+
+      <p class="contact">
+        Questions or privacy requests? Contact us at
+        <a href="mailto:flubbogd@gmail.com">flubbogd@gmail.com</a>.
+      </p>
+
+      <footer>
+        <p>&copy; 2026 flubbo. All rights reserved.</p>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
